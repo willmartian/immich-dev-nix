@@ -10,7 +10,7 @@ Requires NixOS with `programs.nix-ld.enable = true`. x86_64-linux only.
 
 ```sh
 git clone https://github.com/immich-app/immich
-git clone <this repo> immich-dev-nix
+git clone https://github.com/willmartian/immich-dev-nix
 cd immich
 echo 'use flake ../immich-dev-nix' > .envrc
 echo .envrc >> .git/info/exclude
